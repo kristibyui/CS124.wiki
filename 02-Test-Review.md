@@ -21,7 +21,8 @@ You do not need to do error checking for negative number inputs.
 
 When you write the program, you should have at least 1 function in addition to your main (more modularization credit for creating separate functions for separate tasks).
 
-Now… change your program to handle different fractions of cell replication.  When cancer cells divide (replicate), not all of them replicate, only a fraction do.
+## NOW, AS A CHALLENGE...
+## Change your program to handle different fractions of cell replication.  When cancer cells divide (replicate), not all of them replicate, only a fraction do.
 
 You must prompt the user for the fraction this time.  It should be a percent.  For example:
 
@@ -48,11 +49,11 @@ If you put 100% into the example above you’ll get the same answer as the first
 We use integers for these calculations because we don’t count a cell that doesn’t completely divide.
 If we were dealing with something that we needed to keep track of the fractions, for instance money,  we’d want to use doubles for our calculations (since something like $45,699.89 has 7 significant figures) and then manipulate our display to only show two decimal places.
 
-Solutions to these:
+Some code to get you started...
 
-https://onlinegdb.com/BkpXzx5PM
+<script src="//onlinegdb.com/embed/js/HyyYsJRDM?theme=dark"></script>
 
-https://onlinegdb.com/B1u8zxcDf
+
 
 
 
