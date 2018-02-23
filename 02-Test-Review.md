@@ -51,7 +51,7 @@ If we were dealing with something that we needed to keep track of the fractions,
 
 Some code to get you started...
 
-<script src="//onlinegdb.com/embed/js/HyyYsJRDM?theme=dark"></script>
+https://onlinegdb.com/HyyYsJRDM
 
 
 
