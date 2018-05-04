@@ -1,1 +1,1 @@
-Example of proper style: https://onlinegdb.com/SyNcQEYTf
+Example of proper style: https://onlinegdb.com/r1s784FTf
