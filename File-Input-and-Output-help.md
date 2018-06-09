@@ -1,0 +1,2 @@
+Here is some code to help you learn file input and output: https://onlinegdb.com/SkiguiFem
+Online GDB has a problem in that it will not allow you to write to a file, so you need to copy this over to your machine and run it in order to have the file writing work. All code works, however.
